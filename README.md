@@ -73,6 +73,8 @@
 
 </details>
 
+---
+
 <details>
 <summary>💡<strong>アイデア工房（開発中）</strong></summary>
 
@@ -117,8 +119,12 @@
 
 </details>
 
+---
+
 <details>
 <summary>🎮<strong>ゲーム紹介サイト</strong></summary>
+
+---
 
 | 項目 | 詳細 |
 | --- | --- |
@@ -155,6 +161,8 @@ Next.jsを使用したWebアプリケーションの制作課題。指定され�
 - デモサイト：https://re-play-eta.vercel.app
 
 </details>
+
+---
 
 ### 📫 連絡先
 メールアドレス：s25008@std.it-college.ac.jp
