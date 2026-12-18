@@ -5,6 +5,11 @@
 実際に手を動かしながらスキルを磨いています。  
 フロントエンドからバックエンド、データベース、環境構築まで幅広く学習しています。
 
+## 💡 興味・関心
+- AI・機械学習を活用したWebアプリ開発
+- Webサービスの設計・実装・運用
+- ITインフラ・環境構築
+
 ## 🛠️ 技術スタック
 
 ### 開発言語
@@ -29,6 +34,22 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+<details>
+<summary><strong>資格・免許</strong></summary>
+
+- SEA/J Certified Security Basic Master
+- CompTIA IT fundamentals (ITF+)
+- インターネット検定 ドットコムマスター ベーシック
+- Linux技術者認定資格 LinuC レベル1 101試験
+- サーティファイ Python プログラミング能力認定試験 2級
+- サーティファイ Javaプログラミング能力認定試験 3級
+- サーティファイ コミュニケーション検定 初級
+- 普通自動車第一種運転免許（AT限定）
+
+</details>
 
 ## 🎨 プロジェクト・作品紹介
 
